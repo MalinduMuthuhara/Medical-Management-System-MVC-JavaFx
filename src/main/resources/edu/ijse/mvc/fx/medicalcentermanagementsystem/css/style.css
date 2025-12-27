@@ -1,0 +1,125 @@
+.root {
+    -fx-font-family: "Inter", "Segoe UI", sans-serif;
+    -fx-background-color: #f7f9fc;
+}
+
+.label {
+    -fx-text-fill: #4a5568;
+    -fx-font-size: 14px;
+}
+
+.label:title {
+    -fx-font-size: 22px;
+    -fx-text-fill: #2b6cb0;
+    -fx-font-weight: bold;
+}
+
+.text-field,
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 8 14;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1a202c;
+}
+
+.text-field:focused,
+.combo-box:focused {
+    -fx-border-color: #63b3ed;
+    -fx-background-color: #ffffff;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1a202c;
+    -fx-padding: 8 12;
+}
+
+.button {
+    -fx-background-radius: 10px;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-pref-height: 40px;
+    -fx-cursor: hand;
+}
+
+.button[text="Save"] {
+    -fx-background-color: #38a169;
+    -fx-text-fill: #ffffff;
+}
+
+.button[text="Save"]:hover {
+    -fx-background-color: #48bb78;
+}
+
+.button[text="Update"] {
+    -fx-background-color: #3182ce;
+    -fx-text-fill: #ffffff;
+}
+
+.button[text="Update"]:hover {
+    -fx-background-color: #4299e1;
+}
+
+.button[text="Delete"] {
+    -fx-background-color: #e53e3e;
+    -fx-text-fill: #ffffff;
+}
+
+.button[text="Delete"]:hover {
+    -fx-background-color: #f56565;
+}
+
+.button[text="Reset"] {
+    -fx-background-color: #cbd5e1;
+    -fx-text-fill: #2d3748;
+}
+
+.button[text="Reset"]:hover {
+    -fx-background-color: #e2e8f0;
+}
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d9e2ec;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 10;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #edf2f7;
+    -fx-background-radius: 12px 12px 0 0;
+}
+
+.table-view .column-header,
+.table-view .label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2b6cb0;
+    -fx-padding: 12;
+}
+
+.table-view .table-row-cell {
+    -fx-padding: 10;
+    -fx-background-color: #ffffff;
+}
+
+.table-view .table-row-cell:filled:nth-child(even) {
+    -fx-background-color: #f7fafc;
+}
+
+.table-view .table-row-cell:filled:hover {
+    -fx-background-color: #ebf8ff;
+}
+
+.table-view .table-row-cell:filled:selected {
+    -fx-background-color: #63b3ed;
+    -fx-text-fill: #ffffff;
+}
+
+.anchor-pane {
+    -fx-padding: 25px;
+}
